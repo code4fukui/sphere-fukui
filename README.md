@@ -1,25 +1,29 @@
 # sphere-fukui
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A project that creates a 360-degree photo sphere using JavaScript and Three.js.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-[https://code4fukui.github.io/sphere-fukui/](https://code4fukui.github.io/sphere-fukui/)
+**Live demo**: https://code4fukui.github.io/sphere-fukui/
 
 ## Features
-- Displays a collection of 360-degree photos as a rotating sphere
-- Allows users to navigate the sphere by using the arrow keys or mouse scroll
-- Automatically scales the sphere size based on the distance from the camera
 
-## Requirements
-This project requires the following:
-- Modern web browser with support for JavaScript and HTML5 canvas
+- 3d visualization
 
-## Usage
-To use the project, simply open the `index.html` file in a web browser.
+## Technology Stack
 
-## Data / API
-The project uses images hosted on the `code4fukui.github.io` domain.
+**Browser modules (ES imports):**
+
+- [`egxr.js`](https://code4fukui.github.io/egxr.js/egxr.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/sphere-fukui/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
